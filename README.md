@@ -25,11 +25,7 @@ Building reliable ML systems, native inference runtimes, evaluation pipelines, d
 ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
 
-I work on the evaluation side of machine learning: whether a metric measures what it claims
-to, whether a result survives a change of preprocessing, and what a model costs to run on
-hardware you actually have. Each project below is built around an experiment rather than a
-demo, and reports the number that settles it.
-
+I work at the intersection of machine learning, applied mathematics, and software engineering. My interests span autonomous research systems, statistical learning, efficient inference, and computational reasoning. I approach problems through mathematical formulation, experimental validation, and reproducible implementation, with particular attention to generalization, uncertainty, and computational efficiency.
 
 ## Featured collaboration: Noesis / EigenBrains
 
